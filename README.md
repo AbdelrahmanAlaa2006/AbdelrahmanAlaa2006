@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Abdelrahman Alaa — Co-Founder & Full-Stack Developer at GitFekra" width="100%">
+  <img src="./assets/header.svg" alt="Abdelrahman Alaa — Founder & Full-Stack Developer at GitFekra" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ### What I'm building: GitFekra
 
-**GitFekra (جِت فِكرة)** is a software company I co-founded to build education platforms for private teachers in Egypt. Each teacher gets their own branded platform, with their name, logo, colours and custom domain, all running on one shared, multi-tenant system.
+**GitFekra (جِت فِكرة)** is a software company I founded to build education platforms for private teachers in Egypt. Each teacher gets their own branded platform, with their name, logo, colours and custom domain, all running on one shared, multi-tenant system.
 
 - **Multi-tenant architecture.** One React app and one database serve every teacher. Each tenant resolves from its own domain and gets its own theme, features and content.
 - **Security first.** PostgreSQL Row-Level Security isolates every tenant's data. Server-side rules enforce exam attempts, content locks and device limits, and privileged actions run through audited RPCs.
@@ -45,7 +45,7 @@ Platforms are live today for teachers across English, Programming & AI, Mathemat
 
 ### Highlights
 
-- Co-founded GitFekra and took it from idea to live platforms used daily by students
+- Founded GitFekra and took it from idea to live platforms used daily by students
 - Honored at the **Digital Egypt Pioneers Initiative (DEPI)** top-performers ceremony, El-Beheira (MCIT)
 - Completed the DEPI **Microsoft Power BI Specialist** track and led the capstone team
 
