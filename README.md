@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/gitfekra-banner.svg" alt="Abdelrahman Alaa — Founder & Full-Stack Developer at GitFekra" width="100%">
+  <img src="./assets/gitfekra-banner-v2.svg" alt="Abdelrahman Alaa — Founder & Full-Stack Developer at GitFekra" width="100%">
 </p>
 
 <p align="center">
