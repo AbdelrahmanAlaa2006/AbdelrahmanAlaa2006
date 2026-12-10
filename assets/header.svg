@@ -11,8 +11,6 @@
 </style>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14110e"/><stop offset="1" stop-color="#0f1c1a"/></linearGradient>
 <radialGradient id="glow" cx="0.8" cy="0.4" r="0.6"><stop offset="0" stop-color="#58b3a1" stop-opacity="0.2"/><stop offset="1" stop-color="#58b3a1" stop-opacity="0"/></radialGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="#f5c84c" stop-opacity="0.45"/><stop offset="0.35" stop-color="#d4af37" stop-opacity="0.18"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
-<radialGradient id="core" cx="0.4" cy="0.38" r="0.7"><stop offset="0" stop-color="#ffe89a"/><stop offset="0.55" stop-color="#f0c040"/><stop offset="1" stop-color="#c9971f"/></radialGradient>
 <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#d4af37"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></linearGradient>
 </defs>
 <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
@@ -34,11 +32,4 @@
 <text x="92" y="214" class="role" clip-path="url(#c4)">Cybersecurity Student</text>
 <rect y="186" width="2.5" height="33" rx="1" fill="#d4af37"><animate attributeName="x" dur="17.0s" repeatCount="indefinite" keyTimes="0.0000;0.8000;0.8706;0.9647;0.9882;1.0000" values="96.0;96.0;404.0;404.0;96.0;96.0"/><animate attributeName="opacity" dur="17.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.8000;0.9882" values="0;1;0"/></rect>
 <text x="62" y="266" class="sub">Building education platforms for teachers at GitFekra · gitfekra.com</text>
-<g transform="translate(1078,70)">
-<circle r="46" fill="url(#halo)"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" repeatCount="indefinite"/></circle>
-<circle r="10" fill="none" stroke="#f5c84c" stroke-width="1.4"><animate attributeName="r" values="10;44" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.2s" repeatCount="indefinite"/></circle>
-<circle r="10" fill="none" stroke="#f5c84c" stroke-width="1.1"><animate attributeName="r" values="10;44" dur="3.2s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
-<circle r="9.5" fill="url(#core)"><animate attributeName="r" values="9;10.5;9" dur="3.2s" repeatCount="indefinite"/></circle>
-<circle cx="-2.8" cy="-3" r="2.6" fill="#fff8dc" opacity="0.85"/>
-</g>
 </svg>
